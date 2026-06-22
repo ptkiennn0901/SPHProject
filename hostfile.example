@@ -1,0 +1,5 @@
+# hostfile.example — cụm 3 máy, 2 rank mỗi máy = 6 rank (mục 2.5)
+# Copy thành ~/hostfile và sửa IP/hostname cho khớp /etc/hosts của bạn.
+node1 slots=2
+node2 slots=2
+node3 slots=2
